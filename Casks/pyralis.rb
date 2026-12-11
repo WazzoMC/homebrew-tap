@@ -3,8 +3,8 @@
 # filled in, so edit it here, never in the tap.
 #   Install:  brew install --cask wazzomc/tap/pyralis
 cask "pyralis" do
-  version "1.3.0"
-  sha256 "e57bef6702cef041e3d077a7b975d7dd06e45cd428a2a1b16129e72e127bbfb1"
+  version "1.4.0"
+  sha256 "cc1b62623a7cb8b2514cd1ed2745a5348778fe25ecd0af646f0f3f9a88fcb55f"
 
   url "https://github.com/WazzoMC/pyralis/releases/download/v#{version}/Pyralis-#{version}.dmg"
   name "Pyralis"
